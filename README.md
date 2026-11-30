@@ -4,7 +4,7 @@
   </a>
 </p>
 
-# QRZCB Mobile - Official Android App 📻
+# QRZCB Mobile - Official Android App / FT8-MAP Version📻
 
 [![Release](https://img.shields.io/badge/version-3.7.1%20(Build%2046)-blue.svg)](https://qrzcb.io)
 [![Android](https://img.shields.io/badge/platform-Android%207.0%2B-green.svg)](https://qrzcb.io)
@@ -28,12 +28,15 @@ Puoi scaricare direttamente l'ultimo file APK per il tuo smartphone o tablet And
 
 ## 🚀 Caratteristiche Principali
 
-* **Accesso Ufficiale & Google Sign-In**: Login con nominativo CB, autenticazione Google conforme agli standard Google Play Store con 3 percorsi guidati (`Register my callsign`, `Link my callsign`, `Request a DX callsign`), Pre-Register e Registrazione completa con selezione geografica assistita.
-* **Callbook Internazionale**: Ricerca istantanea di nominativi CB / 11m, coordinate, griglie QRA locator, statistiche operatore e schede stazione complete.
 * **Mappa FT8 27MHz Multilayer in Tempo Reale**:
-  - **Mappa Natural Earth a Puntini** ad alto contrasto con selettore rapido **DAY / NIGHT**.
+    - **Mappa Natural Earth a Puntini** ad alto contrasto con selettore rapido **DAY / NIGHT**.
   - **Pin Distintivi per Rete**: Quadrato bianco per XZGroup Net, cerchio bianco per PSK-Reporter, badge ciano con lettera **`W`** per gli utenti registrati QRZCB.io e modalità **`1°` / `2°`** (`VIEW EVEN/ODD`).
   - **Archi Great-Circle per Fascia di Distanza** (`< 1.000 km`, `1.000–3.499 km`, `≥ 3.500 km`), banner **Recent Spot**, terminatore solare **Daylight**, **Plancia Live Feed**, **Grafico Attività 60 Minuti** e sincronizzazione incrementale a basso consumo dati.
+  
+* **Accesso Ufficiale & Google Sign-In**: Login con nominativo CB, autenticazione Google conforme agli standard Google Play Store con 3 percorsi guidati (`Register my callsign`, `Link my callsign`, `Request a DX callsign`), Pre-Register e Registrazione completa con selezione geografica assistita.
+* **Callbook Internazionale**: Ricerca istantanea di nominativi CB / 11m, coordinate, griglie QRA locator, statistiche operatore e schede stazione complete.
+
+
 * **My eQSLs & Profilo Dark Mode**:
   - Avatar e copertina stazione Dark Mode dedicati, visualizzazione dell'ultima eQSL ricevuta e dell'ultima eQSL inviata.
   - Galleria **My eQSLs** con conteggio totale e navigazione paginata a 20 cartoline per pagina.
